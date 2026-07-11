@@ -1,0 +1,141 @@
+﻿material_id,descricao,familia,unidade,estoque_atual,estoque_seguranca,deficit_estoque,cobertura_dias,lead_time_reposicao_dias,classificacao_risco
+MAT-0139,Material industrial 139,Embalagens,KG,211.34,513.76,302.42,7.82,15,Abaixo do estoque de segurança
+MAT-0013,Material industrial 013,Fixadores,UN,118.2,294.06,175.86,5.23,28,Abaixo do estoque de segurança
+MAT-0068,Material industrial 068,Aço,KG,56.39,203.87,147.48,5.26,18,Abaixo do estoque de segurança
+MAT-0029,Material industrial 029,Fixadores,UN,170.32,306.6,136.28,7.78,31,Abaixo do estoque de segurança
+MAT-0092,Material industrial 092,Químicos,L,98.73,218.85,120.12,6.77,15,Abaixo do estoque de segurança
+MAT-0073,Material industrial 073,Componentes comprados,UN,385.47,498.96,113.49,13.91,14,Abaixo do estoque de segurança
+MAT-0134,Material industrial 134,Alumínio,KG,110.82,218.25,107.43,7.62,40,Abaixo do estoque de segurança
+MAT-0106,Material industrial 106,Fixadores,KG,107.6,211.82,104.22,8.64,36,Abaixo do estoque de segurança
+MAT-0104,Material industrial 104,Químicos,UN,39.22,140.48,101.26,4.47,33,Abaixo do estoque de segurança
+MAT-0079,Material industrial 079,Componentes comprados,UN,67.71,162.36,94.65,7.51,6,Abaixo do estoque de segurança
+MAT-0110,Material industrial 110,Plásticos,UN,87.1,170.62,83.52,9.7,14,Abaixo do estoque de segurança
+MAT-0069,Material industrial 069,Plásticos,UN,99.39,181.9,82.51,9.29,24,Abaixo do estoque de segurança
+MAT-0103,Material industrial 103,Químicos,KG,127.25,207.0,79.75,12.29,4,Abaixo do estoque de segurança
+MAT-0131,Material industrial 131,Aço,UN,145.19,219.64,74.45,12.56,28,Abaixo do estoque de segurança
+MAT-0043,Material industrial 043,Plásticos,UN,121.1,195.51,74.41,4.34,15,Abaixo do estoque de segurança
+MAT-0120,Material industrial 120,Alumínio,UN,177.47,246.78,69.31,6.47,33,Abaixo do estoque de segurança
+MAT-0001,Material industrial 001,Fixadores,UN,96.93,161.92,64.99,9.58,13,Abaixo do estoque de segurança
+MAT-0074,Material industrial 074,Fixadores,UN,61.78,122.58,60.8,9.07,23,Abaixo do estoque de segurança
+MAT-0003,Material industrial 003,Componentes comprados,UN,171.26,232.0,60.74,14.76,40,Abaixo do estoque de segurança
+MAT-0008,Material industrial 008,Componentes comprados,UN,51.5,108.81,57.31,6.15,21,Abaixo do estoque de segurança
+MAT-0031,Material industrial 031,Alumínio,UN,78.67,134.34,55.67,3.51,17,Abaixo do estoque de segurança
+MAT-0020,Material industrial 020,Químicos,M,72.43,127.79,55.36,7.37,23,Abaixo do estoque de segurança
+MAT-0126,Material industrial 126,Embalagens,M,47.85,101.9,54.05,4.7,26,Abaixo do estoque de segurança
+MAT-0012,Material industrial 012,Químicos,UN,84.67,123.15,38.48,10.31,39,Abaixo do estoque de segurança
+MAT-0054,Material industrial 054,Fixadores,UN,83.63,121.36,37.73,5.51,21,Abaixo do estoque de segurança
+MAT-0042,Material industrial 042,Químicos,UN,45.47,81.76,36.29,7.79,26,Abaixo do estoque de segurança
+MAT-0125,Material industrial 125,Embalagens,UN,103.38,139.2,35.82,7.43,25,Abaixo do estoque de segurança
+MAT-0048,Material industrial 048,Alumínio,KG,114.18,149.52,35.34,10.69,6,Abaixo do estoque de segurança
+MAT-0070,Material industrial 070,Alumínio,UN,71.21,105.76,34.55,10.77,19,Abaixo do estoque de segurança
+MAT-0081,Material industrial 081,Alumínio,M,143.61,174.42,30.81,14.0,44,Abaixo do estoque de segurança
+MAT-0066,Material industrial 066,Plásticos,KG,57.17,86.24,29.07,4.64,33,Abaixo do estoque de segurança
+MAT-0102,Material industrial 102,Plásticos,KG,29.92,56.9,26.98,2.63,26,Abaixo do estoque de segurança
+MAT-0037,Material industrial 037,Alumínio,UN,195.89,222.7,26.81,8.8,8,Abaixo do estoque de segurança
+MAT-0056,Material industrial 056,Aço,UN,56.52,82.92,26.4,8.18,3,Abaixo do estoque de segurança
+MAT-0023,Material industrial 023,Aço,L,12.9,37.38,24.48,2.42,4,Abaixo do estoque de segurança
+MAT-0046,Material industrial 046,Químicos,UN,33.38,57.36,23.98,6.98,23,Abaixo do estoque de segurança
+MAT-0040,Material industrial 040,Aço,UN,106.11,127.28,21.17,6.67,29,Abaixo do estoque de segurança
+MAT-0080,Material industrial 080,Alumínio,KG,54.61,75.35,20.74,7.97,8,Abaixo do estoque de segurança
+MAT-0018,Material industrial 018,Aço,UN,34.11,54.7,20.59,6.24,43,Abaixo do estoque de segurança
+MAT-0138,Material industrial 138,Embalagens,UN,103.53,121.03,17.5,16.25,13,Abaixo do estoque de segurança
+MAT-0082,Material industrial 082,Aço,KG,75.07,90.96,15.89,9.9,39,Abaixo do estoque de segurança
+MAT-0060,Material industrial 060,Químicos,KG,48.32,63.72,15.4,13.65,11,Abaixo do estoque de segurança
+MAT-0002,Material industrial 002,Aço,M,33.71,48.07,14.36,13.32,39,Abaixo do estoque de segurança
+MAT-0130,Material industrial 130,Aço,KG,12.65,26.64,13.99,4.27,26,Abaixo do estoque de segurança
+MAT-0063,Material industrial 063,Fixadores,KG,38.34,52.29,13.95,6.6,12,Abaixo do estoque de segurança
+MAT-0055,Material industrial 055,Componentes comprados,UN,19.2,33.0,13.8,6.4,10,Abaixo do estoque de segurança
+MAT-0091,Material industrial 091,Aço,UN,256.85,269.0,12.15,19.1,36,Abaixo do estoque de segurança
+MAT-0021,Material industrial 021,Aço,UN,25.58,37.6,12.02,6.8,28,Abaixo do estoque de segurança
+MAT-0121,Material industrial 121,Aço,UN,211.2,222.87,11.67,18.01,44,Abaixo do estoque de segurança
+MAT-0058,Material industrial 058,Componentes comprados,UN,3.78,14.75,10.97,1.28,45,Abaixo do estoque de segurança
+MAT-0086,Material industrial 086,Aço,KG,15.07,25.92,10.85,6.98,26,Abaixo do estoque de segurança
+MAT-0095,Material industrial 095,Químicos,UN,114.39,124.74,10.35,12.84,39,Abaixo do estoque de segurança
+MAT-0072,Material industrial 072,Fixadores,UN,13.88,23.28,9.4,7.15,19,Abaixo do estoque de segurança
+MAT-0097,Material industrial 097,Alumínio,UN,19.79,28.98,9.19,9.56,25,Abaixo do estoque de segurança
+MAT-0057,Material industrial 057,Componentes comprados,UN,76.07,84.3,8.23,13.54,33,Abaixo do estoque de segurança
+MAT-0038,Material industrial 038,Aço,UN,30.53,38.7,8.17,7.89,12,Abaixo do estoque de segurança
+MAT-0116,Material industrial 116,Aço,L,10.39,18.06,7.67,8.05,27,Abaixo do estoque de segurança
+MAT-0017,Material industrial 017,Componentes comprados,KG,88.69,95.1,6.41,13.99,26,Abaixo do estoque de segurança
+MAT-0089,Material industrial 089,Alumínio,UN,11.67,18.0,6.33,3.24,4,Abaixo do estoque de segurança
+MAT-0067,Material industrial 067,Embalagens,M,19.08,24.4,5.32,15.64,44,Abaixo do estoque de segurança
+MAT-0059,Material industrial 059,Componentes comprados,UN,57.06,61.47,4.41,8.35,15,Abaixo do estoque de segurança
+MAT-0030,Material industrial 030,Químicos,L,94.64,97.92,3.28,11.6,27,Abaixo do estoque de segurança
+MAT-0118,Material industrial 118,Aço,UN,37.02,38.72,1.7,7.65,35,Abaixo do estoque de segurança
+MAT-0135,Material industrial 135,Alumínio,UN,45.72,46.86,1.14,5.85,36,Abaixo do estoque de segurança
+MAT-0028,Material industrial 028,Aço,UN,11.62,12.18,0.56,6.68,45,Abaixo do estoque de segurança
+MAT-0004,Material industrial 004,Aço,UN,148.96,148.32,-0.64,9.04,7,Adequado
+MAT-0096,Material industrial 096,Plásticos,UN,65.58,63.8,-1.78,11.31,22,Risco durante o lead time
+MAT-0111,Material industrial 111,Embalagens,UN,175.42,173.52,-1.9,9.1,40,Risco durante o lead time
+MAT-0010,Material industrial 010,Componentes comprados,KG,122.63,120.42,-2.21,18.33,29,Risco durante o lead time
+MAT-0099,Material industrial 099,Químicos,M,134.08,130.91,-3.17,13.31,5,Adequado
+MAT-0039,Material industrial 039,Alumínio,KG,11.4,8.16,-3.24,8.38,11,Risco durante o lead time
+MAT-0007,Material industrial 007,Fixadores,UN,84.65,80.8,-3.85,5.24,13,Risco durante o lead time
+MAT-0094,Material industrial 094,Embalagens,UN,28.8,24.05,-4.75,5.99,9,Risco durante o lead time
+MAT-0014,Material industrial 014,Químicos,UN,201.74,195.86,-5.88,14.42,31,Risco durante o lead time
+MAT-0071,Material industrial 071,Fixadores,UN,70.67,64.3,-6.37,10.99,4,Adequado
+MAT-0049,Material industrial 049,Componentes comprados,KG,142.7,134.4,-8.3,14.86,10,Adequado
+MAT-0100,Material industrial 100,Plásticos,KG,60.66,52.22,-8.44,16.26,11,Adequado
+MAT-0107,Material industrial 107,Componentes comprados,M,74.96,65.85,-9.11,17.08,37,Risco durante o lead time
+MAT-0098,Material industrial 098,Alumínio,UN,26.98,17.8,-9.18,7.58,44,Risco durante o lead time
+MAT-0078,Material industrial 078,Componentes comprados,KG,164.85,155.65,-9.2,11.65,44,Risco durante o lead time
+MAT-0005,Material industrial 005,Químicos,UN,42.73,33.48,-9.25,11.49,4,Adequado
+MAT-0090,Material industrial 090,Componentes comprados,UN,22.15,12.66,-9.49,10.5,33,Risco durante o lead time
+MAT-0045,Material industrial 045,Fixadores,UN,23.19,12.96,-10.23,14.31,8,Adequado
+MAT-0136,Material industrial 136,Aço,UN,78.54,66.42,-12.12,10.64,37,Risco durante o lead time
+MAT-0006,Material industrial 006,Alumínio,KG,44.63,31.76,-12.87,11.24,44,Risco durante o lead time
+MAT-0077,Material industrial 077,Aço,KG,62.37,46.6,-15.77,13.38,39,Risco durante o lead time
+MAT-0064,Material industrial 064,Plásticos,UN,48.23,32.2,-16.03,10.48,24,Risco durante o lead time
+MAT-0016,Material industrial 016,Químicos,UN,128.1,110.64,-17.46,13.89,22,Risco durante o lead time
+MAT-0035,Material industrial 035,Aço,M,78.37,59.64,-18.73,15.77,33,Risco durante o lead time
+MAT-0022,Material industrial 022,Componentes comprados,L,60.9,41.15,-19.75,7.4,27,Risco durante o lead time
+MAT-0123,Material industrial 123,Aço,UN,110.89,90.99,-19.9,10.97,7,Adequado
+MAT-0132,Material industrial 132,Componentes comprados,UN,67.16,47.07,-20.09,12.84,30,Risco durante o lead time
+MAT-0129,Material industrial 129,Químicos,UN,73.92,53.76,-20.16,9.63,14,Risco durante o lead time
+MAT-0083,Material industrial 083,Plásticos,KG,231.49,210.51,-20.98,9.9,28,Risco durante o lead time
+MAT-0075,Material industrial 075,Alumínio,UN,156.44,134.29,-22.15,15.14,9,Adequado
+MAT-0093,Material industrial 093,Componentes comprados,KG,89.61,64.87,-24.74,17.96,8,Adequado
+MAT-0051,Material industrial 051,Componentes comprados,UN,69.63,40.8,-28.83,20.48,23,Risco durante o lead time
+MAT-0105,Material industrial 105,Plásticos,KG,92.74,62.86,-29.88,20.65,8,Adequado
+MAT-0025,Material industrial 025,Componentes comprados,UN,86.78,56.76,-30.02,16.82,30,Risco durante o lead time
+MAT-0122,Material industrial 122,Componentes comprados,KG,223.43,192.6,-30.83,20.88,27,Risco durante o lead time
+MAT-0047,Material industrial 047,Alumínio,UN,85.72,54.53,-31.19,11.0,9,Adequado
+MAT-0061,Material industrial 061,Componentes comprados,KG,81.2,48.26,-32.94,31.97,16,Adequado
+MAT-0108,Material industrial 108,Alumínio,UN,143.88,109.55,-34.33,9.19,38,Risco durante o lead time
+MAT-0015,Material industrial 015,Fixadores,KG,63.42,27.72,-35.7,13.73,25,Risco durante o lead time
+MAT-0115,Material industrial 115,Aço,UN,175.19,136.1,-39.09,12.87,29,Risco durante o lead time
+MAT-0101,Material industrial 101,Componentes comprados,UN,176.89,135.81,-41.08,11.72,38,Risco durante o lead time
+MAT-0027,Material industrial 027,Componentes comprados,UN,139.64,95.03,-44.61,24.98,34,Risco durante o lead time
+MAT-0034,Material industrial 034,Plásticos,UN,74.51,29.22,-45.29,15.3,23,Risco durante o lead time
+MAT-0076,Material industrial 076,Fixadores,L,173.21,127.62,-45.59,24.43,34,Risco durante o lead time
+MAT-0137,Material industrial 137,Aço,UN,111.26,63.0,-48.26,12.36,40,Risco durante o lead time
+MAT-0032,Material industrial 032,Alumínio,KG,177.96,126.45,-51.51,21.11,18,Adequado
+MAT-0011,Material industrial 011,Embalagens,L,104.61,49.56,-55.05,14.78,38,Risco durante o lead time
+MAT-0117,Material industrial 117,Plásticos,UN,148.03,91.49,-56.54,11.33,15,Risco durante o lead time
+MAT-0119,Material industrial 119,Aço,KG,182.77,124.2,-58.57,22.07,8,Adequado
+MAT-0041,Material industrial 041,Químicos,UN,329.4,266.6,-62.8,24.71,30,Risco durante o lead time
+MAT-0087,Material industrial 087,Embalagens,L,184.95,117.1,-67.85,15.79,39,Risco durante o lead time
+MAT-0114,Material industrial 114,Químicos,UN,151.89,79.9,-71.99,19.01,8,Adequado
+MAT-0052,Material industrial 052,Plásticos,UN,177.23,104.58,-72.65,15.25,26,Risco durante o lead time
+MAT-0062,Material industrial 062,Fixadores,KG,331.91,255.55,-76.36,24.68,12,Adequado
+MAT-0009,Material industrial 009,Fixadores,KG,215.97,132.75,-83.22,14.64,4,Adequado
+MAT-0065,Material industrial 065,Componentes comprados,M,229.35,141.36,-87.99,12.98,36,Risco durante o lead time
+MAT-0124,Material industrial 124,Fixadores,UN,307.66,217.62,-90.04,18.38,26,Risco durante o lead time
+MAT-0133,Material industrial 133,Aço,UN,165.01,70.2,-94.81,23.51,37,Risco durante o lead time
+MAT-0088,Material industrial 088,Fixadores,UN,284.29,184.16,-100.13,24.7,25,Risco durante o lead time
+MAT-0026,Material industrial 026,Alumínio,KG,230.77,127.98,-102.79,32.46,32,Adequado
+MAT-0036,Material industrial 036,Fixadores,UN,229.65,125.44,-104.21,29.29,8,Adequado
+MAT-0085,Material industrial 085,Químicos,UN,273.84,160.02,-113.82,23.96,25,Risco durante o lead time
+MAT-0033,Material industrial 033,Plásticos,UN,283.85,166.4,-117.45,22.18,38,Risco durante o lead time
+MAT-0109,Material industrial 109,Aço,UN,381.34,252.72,-128.62,18.11,22,Risco durante o lead time
+MAT-0113,Material industrial 113,Plásticos,KG,202.37,68.82,-133.55,17.64,30,Risco durante o lead time
+MAT-0112,Material industrial 112,Aço,UN,206.2,72.0,-134.2,57.28,27,Adequado
+MAT-0084,Material industrial 084,Aço,UN,273.58,110.64,-162.94,19.78,16,Adequado
+MAT-0024,Material industrial 024,Químicos,UN,295.16,130.68,-164.48,27.1,15,Adequado
+MAT-0050,Material industrial 050,Alumínio,UN,300.37,122.1,-178.27,36.9,7,Adequado
+MAT-0044,Material industrial 044,Químicos,UN,530.28,344.52,-185.76,18.47,27,Risco durante o lead time
+MAT-0140,Material industrial 140,Aço,UN,640.55,419.73,-220.82,25.94,25,Adequado
+MAT-0053,Material industrial 053,Plásticos,L,319.08,96.56,-222.52,26.44,29,Risco durante o lead time
+MAT-0127,Material industrial 127,Embalagens,UN,390.0,139.95,-250.05,41.8,14,Adequado
+MAT-0128,Material industrial 128,Plásticos,KG,374.96,80.1,-294.86,42.13,29,Adequado
+MAT-0019,Material industrial 019,Embalagens,M,618.25,204.84,-413.41,54.33,13,Adequado

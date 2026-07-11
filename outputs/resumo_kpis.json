@@ -1,0 +1,13 @@
+{
+  "otd_percentual": 65.36,
+  "lead_time_medio_dias": 7.41,
+  "ordens_atrasadas_abertas": 76.0,
+  "backlog_total_unidades": 64682.0,
+  "materiais_abaixo_seguranca": 65.0,
+  "cobertura_media_dias": 13.8,
+  "valor_total_estoque": 929929.19,
+  "pedidos_em_aberto": 116.0,
+  "valor_carteira_aberta": 3005209.95,
+  "producao_planejada_total": 326310,
+  "producao_realizada_total": 227956
+}

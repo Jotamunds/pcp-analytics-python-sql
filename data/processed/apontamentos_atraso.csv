@@ -1,0 +1,275 @@
+﻿apontamento_id,ordem_id,motivo_atraso,horas_atraso,data_apontamento,observacao
+ATR-00001,OP-00478,Falta de material,17.0,2025-01-24,Componente não disponível no momento da programação.
+ATR-00002,OP-00385,Quebra de máquina,18.9,2025-01-28,Equipamento aguardando manutenção corretiva.
+ATR-00003,OP-00250,Falta de material,6.0,2025-02-01,Componente não disponível no momento da programação.
+ATR-00004,OP-00397,Reprogramação da produção,52.1,2025-02-01,Prioridade alterada devido à demanda urgente.
+ATR-00005,OP-00542,Falta de material,27.8,2025-02-08,Componente não disponível no momento da programação.
+ATR-00006,OP-00150,Falta de material,45.0,2025-02-18,Componente não disponível no momento da programação.
+ATR-00007,OP-00279,Falta de material,32.6,2025-02-12,Componente não disponível no momento da programação.
+ATR-00008,OP-00439,Falta de material,43.0,2025-03-01,Componente não disponível no momento da programação.
+ATR-00009,OP-00001,Reprogramação da produção,89.7,2025-03-01,Prioridade alterada devido à demanda urgente.
+ATR-00010,OP-00359,Problema de qualidade,7.9,2025-03-04,Lote retido para inspeção ou retrabalho.
+ATR-00011,OP-00359,Falta de material,9.7,2025-03-05,Componente não disponível no momento da programação.
+ATR-00012,OP-00033,Quebra de máquina,3.7,2025-03-06,Equipamento aguardando manutenção corretiva.
+ATR-00013,OP-00033,Falta de material,7.5,2025-03-07,Componente não disponível no momento da programação.
+ATR-00014,OP-00243,Falta de material,38.1,2025-02-25,Componente não disponível no momento da programação.
+ATR-00015,OP-00581,Falta de material,36.8,2025-03-04,Componente não disponível no momento da programação.
+ATR-00016,OP-00087,Reprogramação da produção,27.9,2025-03-04,Prioridade alterada devido à demanda urgente.
+ATR-00017,OP-00087,Quebra de máquina,44.5,2025-03-05,Equipamento aguardando manutenção corretiva.
+ATR-00018,OP-00322,Problema de qualidade,52.6,2025-03-06,Lote retido para inspeção ou retrabalho.
+ATR-00019,OP-00310,Falta de material,37.0,2025-03-05,Componente não disponível no momento da programação.
+ATR-00020,OP-00310,Falta de material,37.1,2025-03-06,Componente não disponível no momento da programação.
+ATR-00021,OP-00538,Problema de qualidade,17.9,2025-03-12,Lote retido para inspeção ou retrabalho.
+ATR-00022,OP-00120,Falta de material,62.3,2025-03-16,Componente não disponível no momento da programação.
+ATR-00023,OP-00497,Outros,8.8,2025-03-20,Ocorrência operacional não classificada.
+ATR-00024,OP-00497,Reprogramação da produção,3.5,2025-03-21,Prioridade alterada devido à demanda urgente.
+ATR-00025,OP-00313,Reprogramação da produção,5.8,2025-03-15,Prioridade alterada devido à demanda urgente.
+ATR-00026,OP-00386,Quebra de máquina,10.8,2025-03-28,Equipamento aguardando manutenção corretiva.
+ATR-00027,OP-00386,Reprogramação da produção,3.4,2025-03-29,Prioridade alterada devido à demanda urgente.
+ATR-00028,OP-00074,Falta de material,16.7,2025-03-30,Componente não disponível no momento da programação.
+ATR-00029,OP-00434,Reprogramação da produção,6.9,2025-03-29,Prioridade alterada devido à demanda urgente.
+ATR-00030,OP-00241,Falta de mão de obra,17.4,2025-03-26,Capacidade reduzida no turno planejado.
+ATR-00031,OP-00408,Problema de qualidade,8.0,2025-03-30,Lote retido para inspeção ou retrabalho.
+ATR-00032,OP-00182,Reprogramação da produção,3.1,2025-04-07,Prioridade alterada devido à demanda urgente.
+ATR-00033,OP-00182,Falta de material,4.0,2025-04-07,Componente não disponível no momento da programação.
+ATR-00034,OP-00041,Problema de qualidade,46.2,2025-04-10,Lote retido para inspeção ou retrabalho.
+ATR-00035,OP-00532,Falta de material,0.2,2025-04-08,Componente não disponível no momento da programação.
+ATR-00036,OP-00532,Quebra de máquina,9.0,2025-04-08,Equipamento aguardando manutenção corretiva.
+ATR-00037,OP-00262,Quebra de máquina,6.5,2025-04-11,Equipamento aguardando manutenção corretiva.
+ATR-00038,OP-00262,Falta de mão de obra,5.0,2025-04-12,Capacidade reduzida no turno planejado.
+ATR-00039,OP-00411,Falta de material,12.0,2025-04-08,Componente não disponível no momento da programação.
+ATR-00040,OP-00392,Falta de mão de obra,9.3,2025-04-24,Capacidade reduzida no turno planejado.
+ATR-00041,OP-00543,Falta de material,61.8,2025-04-20,Componente não disponível no momento da programação.
+ATR-00042,OP-00398,Problema de qualidade,11.4,2025-04-26,Lote retido para inspeção ou retrabalho.
+ATR-00043,OP-00426,Falta de material,6.3,2025-04-23,Componente não disponível no momento da programação.
+ATR-00044,OP-00426,Reprogramação da produção,0.5,2025-04-23,Prioridade alterada devido à demanda urgente.
+ATR-00045,OP-00224,Falta de material,9.4,2025-04-18,Componente não disponível no momento da programação.
+ATR-00046,OP-00363,Quebra de máquina,47.1,2025-05-14,Equipamento aguardando manutenção corretiva.
+ATR-00047,OP-00078,Falta de material,12.0,2025-05-13,Componente não disponível no momento da programação.
+ATR-00048,OP-00566,Falta de material,6.2,2025-05-08,Componente não disponível no momento da programação.
+ATR-00049,OP-00189,Falta de material,20.6,2025-05-13,Componente não disponível no momento da programação.
+ATR-00050,OP-00189,Quebra de máquina,1.9,2025-05-14,Equipamento aguardando manutenção corretiva.
+ATR-00051,OP-00384,Problema de qualidade,6.8,2025-05-15,Lote retido para inspeção ou retrabalho.
+ATR-00052,OP-00384,Reprogramação da produção,2.4,2025-05-15,Prioridade alterada devido à demanda urgente.
+ATR-00053,OP-00315,Reprogramação da produção,25.6,2025-05-18,Prioridade alterada devido à demanda urgente.
+ATR-00054,OP-00508,Problema de qualidade,7.3,2025-05-21,Lote retido para inspeção ou retrabalho.
+ATR-00055,OP-00346,Problema de qualidade,86.1,2025-05-24,Lote retido para inspeção ou retrabalho.
+ATR-00056,OP-00211,Reprogramação da produção,6.6,2025-05-23,Prioridade alterada devido à demanda urgente.
+ATR-00057,OP-00216,Quebra de máquina,20.8,2025-05-30,Equipamento aguardando manutenção corretiva.
+ATR-00058,OP-00216,Falta de material,0.2,2025-05-31,Componente não disponível no momento da programação.
+ATR-00059,OP-00505,Problema de qualidade,6.1,2025-06-02,Lote retido para inspeção ou retrabalho.
+ATR-00060,OP-00039,Quebra de máquina,27.8,2025-05-26,Equipamento aguardando manutenção corretiva.
+ATR-00061,OP-00399,Falta de material,6.2,2025-05-30,Componente não disponível no momento da programação.
+ATR-00062,OP-00314,Falta de material,35.1,2025-06-11,Componente não disponível no momento da programação.
+ATR-00063,OP-00534,Ferramental indisponível,5.6,2025-06-11,Ferramenta em manutenção ou compartilhada.
+ATR-00064,OP-00450,Falta de mão de obra,25.1,2025-06-01,Capacidade reduzida no turno planejado.
+ATR-00065,OP-00450,Falta de material,30.8,2025-06-02,Componente não disponível no momento da programação.
+ATR-00066,OP-00342,Falta de material,6.7,2025-06-09,Componente não disponível no momento da programação.
+ATR-00067,OP-00307,Quebra de máquina,2.3,2025-06-21,Equipamento aguardando manutenção corretiva.
+ATR-00068,OP-00307,Quebra de máquina,6.8,2025-06-21,Equipamento aguardando manutenção corretiva.
+ATR-00069,OP-00321,Outros,22.3,2025-06-27,Ocorrência operacional não classificada.
+ATR-00070,OP-00254,Quebra de máquina,48.9,2025-06-27,Equipamento aguardando manutenção corretiva.
+ATR-00071,OP-00199,Falta de mão de obra,78.4,2025-07-06,Capacidade reduzida no turno planejado.
+ATR-00072,OP-00022,Ferramental indisponível,14.3,2025-08-02,Ferramenta em manutenção ou compartilhada.
+ATR-00073,OP-00332,Reprogramação da produção,18.3,2025-07-21,Prioridade alterada devido à demanda urgente.
+ATR-00074,OP-00094,Reprogramação da produção,16.0,2025-08-08,Prioridade alterada devido à demanda urgente.
+ATR-00075,OP-00094,Falta de material,3.4,2025-08-09,Componente não disponível no momento da programação.
+ATR-00076,OP-00165,Falta de material,8.1,2025-08-12,Componente não disponível no momento da programação.
+ATR-00077,OP-00464,Problema de qualidade,33.3,2025-08-14,Lote retido para inspeção ou retrabalho.
+ATR-00078,OP-00464,Falta de material,79.3,2025-08-15,Componente não disponível no momento da programação.
+ATR-00079,OP-00500,Falta de material,42.3,2025-08-16,Componente não disponível no momento da programação.
+ATR-00080,OP-00500,Quebra de máquina,10.6,2025-08-17,Equipamento aguardando manutenção corretiva.
+ATR-00081,OP-00547,Falta de material,17.8,2025-08-15,Componente não disponível no momento da programação.
+ATR-00082,OP-00407,Falta de mão de obra,22.2,2025-08-19,Capacidade reduzida no turno planejado.
+ATR-00083,OP-00285,Reprogramação da produção,27.9,2025-08-30,Prioridade alterada devido à demanda urgente.
+ATR-00084,OP-00267,Quebra de máquina,6.0,2025-09-03,Equipamento aguardando manutenção corretiva.
+ATR-00085,OP-00054,Reprogramação da produção,25.6,2025-09-01,Prioridade alterada devido à demanda urgente.
+ATR-00086,OP-00367,Falta de material,9.0,2025-09-09,Componente não disponível no momento da programação.
+ATR-00087,OP-00124,Problema de qualidade,14.4,2025-09-08,Lote retido para inspeção ou retrabalho.
+ATR-00088,OP-00109,Problema de qualidade,5.8,2025-09-17,Lote retido para inspeção ou retrabalho.
+ATR-00089,OP-00276,Reprogramação da produção,10.3,2025-09-26,Prioridade alterada devido à demanda urgente.
+ATR-00090,OP-00276,Falta de material,6.5,2025-09-27,Componente não disponível no momento da programação.
+ATR-00091,OP-00252,Reprogramação da produção,17.2,2025-09-22,Prioridade alterada devido à demanda urgente.
+ATR-00092,OP-00235,Reprogramação da produção,7.5,2025-09-30,Prioridade alterada devido à demanda urgente.
+ATR-00093,OP-00203,Falta de material,10.7,2025-09-30,Componente não disponível no momento da programação.
+ATR-00094,OP-00203,Outros,1.4,2025-10-01,Ocorrência operacional não classificada.
+ATR-00095,OP-00055,Outros,20.8,2025-10-04,Ocorrência operacional não classificada.
+ATR-00096,OP-00420,Falta de material,8.4,2025-10-01,Componente não disponível no momento da programação.
+ATR-00097,OP-00344,Falta de material,22.0,2025-10-02,Componente não disponível no momento da programação.
+ATR-00098,OP-00578,Falta de material,68.6,2025-10-11,Componente não disponível no momento da programação.
+ATR-00099,OP-00011,Falta de material,9.5,2025-10-10,Componente não disponível no momento da programação.
+ATR-00100,OP-00507,Falta de material,2.0,2025-10-24,Componente não disponível no momento da programação.
+ATR-00101,OP-00507,Reprogramação da produção,10.2,2025-10-25,Prioridade alterada devido à demanda urgente.
+ATR-00102,OP-00561,Falta de material,13.4,2025-10-11,Componente não disponível no momento da programação.
+ATR-00103,OP-00295,Falta de mão de obra,8.9,2025-10-27,Capacidade reduzida no turno planejado.
+ATR-00104,OP-00331,Reprogramação da produção,22.4,2025-10-14,Prioridade alterada devido à demanda urgente.
+ATR-00105,OP-00057,Problema de qualidade,6.3,2025-10-20,Lote retido para inspeção ou retrabalho.
+ATR-00106,OP-00057,Quebra de máquina,2.6,2025-10-20,Equipamento aguardando manutenção corretiva.
+ATR-00107,OP-00113,Problema de qualidade,3.4,2025-10-30,Lote retido para inspeção ou retrabalho.
+ATR-00108,OP-00113,Falta de material,36.9,2025-10-31,Componente não disponível no momento da programação.
+ATR-00109,OP-00456,Falta de material,103.5,2025-10-27,Componente não disponível no momento da programação.
+ATR-00110,OP-00126,Ferramental indisponível,70.9,2025-10-24,Ferramenta em manutenção ou compartilhada.
+ATR-00111,OP-00288,Falta de mão de obra,12.8,2025-10-28,Capacidade reduzida no turno planejado.
+ATR-00112,OP-00288,Falta de material,11.5,2025-10-29,Componente não disponível no momento da programação.
+ATR-00113,OP-00535,Falta de material,37.6,2025-11-09,Componente não disponível no momento da programação.
+ATR-00114,OP-00520,Falta de material,36.8,2025-11-18,Componente não disponível no momento da programação.
+ATR-00115,OP-00240,Quebra de máquina,7.7,2025-12-04,Equipamento aguardando manutenção corretiva.
+ATR-00116,OP-00599,Falta de mão de obra,9.3,2025-12-02,Capacidade reduzida no turno planejado.
+ATR-00117,OP-00458,Quebra de máquina,40.0,2025-11-30,Equipamento aguardando manutenção corretiva.
+ATR-00118,OP-00600,Quebra de máquina,13.1,2025-12-11,Equipamento aguardando manutenção corretiva.
+ATR-00119,OP-00123,Falta de material,26.3,2025-12-16,Componente não disponível no momento da programação.
+ATR-00120,OP-00003,Falta de material,41.3,2025-12-21,Componente não disponível no momento da programação.
+ATR-00121,OP-00255,Falta de material,5.5,2025-12-20,Componente não disponível no momento da programação.
+ATR-00122,OP-00162,Falta de material,9.5,2025-12-20,Componente não disponível no momento da programação.
+ATR-00123,OP-00108,Problema de qualidade,14.7,2025-12-22,Lote retido para inspeção ou retrabalho.
+ATR-00124,OP-00122,Falta de mão de obra,12.0,2025-12-20,Capacidade reduzida no turno planejado.
+ATR-00125,OP-00283,Reprogramação da produção,32.9,2025-12-19,Prioridade alterada devido à demanda urgente.
+ATR-00126,OP-00283,Ferramental indisponível,2.6,2025-12-20,Ferramenta em manutenção ou compartilhada.
+ATR-00127,OP-00550,Falta de mão de obra,29.2,2026-01-07,Capacidade reduzida no turno planejado.
+ATR-00128,OP-00191,Falta de material,9.0,2025-12-28,Componente não disponível no momento da programação.
+ATR-00129,OP-00175,Reprogramação da produção,11.3,2026-01-09,Prioridade alterada devido à demanda urgente.
+ATR-00130,OP-00043,Falta de material,41.6,2026-01-05,Componente não disponível no momento da programação.
+ATR-00131,OP-00086,Problema de qualidade,0.3,2026-01-06,Lote retido para inspeção ou retrabalho.
+ATR-00132,OP-00086,Outros,27.5,2026-01-07,Ocorrência operacional não classificada.
+ATR-00133,OP-00110,Falta de mão de obra,66.4,2026-01-15,Capacidade reduzida no turno planejado.
+ATR-00134,OP-00177,Problema de qualidade,66.5,2026-01-24,Lote retido para inspeção ou retrabalho.
+ATR-00135,OP-00215,Quebra de máquina,3.4,2026-02-02,Equipamento aguardando manutenção corretiva.
+ATR-00136,OP-00215,Quebra de máquina,3.7,2026-02-02,Equipamento aguardando manutenção corretiva.
+ATR-00137,OP-00378,Quebra de máquina,9.4,2026-02-02,Equipamento aguardando manutenção corretiva.
+ATR-00138,OP-00391,Falta de material,12.1,2026-02-03,Componente não disponível no momento da programação.
+ATR-00139,OP-00234,Problema de qualidade,6.2,2026-02-02,Lote retido para inspeção ou retrabalho.
+ATR-00140,OP-00042,Reprogramação da produção,55.6,2026-02-14,Prioridade alterada devido à demanda urgente.
+ATR-00141,OP-00128,Quebra de máquina,13.8,2026-02-10,Equipamento aguardando manutenção corretiva.
+ATR-00142,OP-00207,Falta de material,65.6,2026-02-20,Componente não disponível no momento da programação.
+ATR-00143,OP-00089,Problema de qualidade,34.7,2026-02-16,Lote retido para inspeção ou retrabalho.
+ATR-00144,OP-00050,Falta de material,7.9,2026-02-18,Componente não disponível no momento da programação.
+ATR-00145,OP-00107,Problema de qualidade,2.9,2026-02-26,Lote retido para inspeção ou retrabalho.
+ATR-00146,OP-00107,Reprogramação da produção,3.9,2026-02-26,Prioridade alterada devido à demanda urgente.
+ATR-00147,OP-00613,Falta de material,12.0,2026-02-25,Componente não disponível no momento da programação.
+ATR-00148,OP-00476,Falta de material,39.9,2026-02-24,Componente não disponível no momento da programação.
+ATR-00149,OP-00551,Falta de material,8.0,2026-03-07,Componente não disponível no momento da programação.
+ATR-00150,OP-00514,Quebra de máquina,22.9,2026-03-12,Equipamento aguardando manutenção corretiva.
+ATR-00151,OP-00433,Falta de material,5.6,2026-03-13,Componente não disponível no momento da programação.
+ATR-00152,OP-00433,Ferramental indisponível,9.8,2026-03-14,Ferramenta em manutenção ou compartilhada.
+ATR-00153,OP-00553,Quebra de máquina,7.5,2026-03-14,Equipamento aguardando manutenção corretiva.
+ATR-00154,OP-00590,Reprogramação da produção,13.2,2026-04-04,Prioridade alterada devido à demanda urgente.
+ATR-00155,OP-00361,Quebra de máquina,8.3,2026-03-24,Equipamento aguardando manutenção corretiva.
+ATR-00156,OP-00297,Falta de material,14.6,2026-03-24,Componente não disponível no momento da programação.
+ATR-00157,OP-00174,Reprogramação da produção,507.0,2026-04-05,Prioridade alterada devido à demanda urgente.
+ATR-00158,OP-00293,Reprogramação da produção,816.2,2026-04-06,Prioridade alterada devido à demanda urgente.
+ATR-00159,OP-00125,Falta de material,17.0,2026-04-03,Componente não disponível no momento da programação.
+ATR-00160,OP-00125,Reprogramação da produção,27.9,2026-04-04,Prioridade alterada devido à demanda urgente.
+ATR-00161,OP-00610,Ferramental indisponível,16.7,2026-03-26,Ferramenta em manutenção ou compartilhada.
+ATR-00162,OP-00006,Quebra de máquina,56.0,2026-04-06,Equipamento aguardando manutenção corretiva.
+ATR-00163,OP-00489,Falta de material,293.3,2026-04-07,Componente não disponível no momento da programação.
+ATR-00164,OP-00489,Quebra de máquina,431.9,2026-04-08,Equipamento aguardando manutenção corretiva.
+ATR-00165,OP-00492,Quebra de máquina,6.7,2026-04-09,Equipamento aguardando manutenção corretiva.
+ATR-00166,OP-00492,Reprogramação da produção,1.7,2026-04-09,Prioridade alterada devido à demanda urgente.
+ATR-00167,OP-00237,Ferramental indisponível,723.7,2026-04-04,Ferramenta em manutenção ou compartilhada.
+ATR-00168,OP-00220,Quebra de máquina,445.1,2026-04-12,Equipamento aguardando manutenção corretiva.
+ATR-00169,OP-00409,Falta de material,593.6,2026-04-15,Componente não disponível no momento da programação.
+ATR-00170,OP-00018,Quebra de máquina,698.6,2026-04-08,Equipamento aguardando manutenção corretiva.
+ATR-00171,OP-00558,Ferramental indisponível,7.2,2026-04-03,Ferramenta em manutenção ou compartilhada.
+ATR-00172,OP-00320,Problema de qualidade,495.6,2026-04-18,Lote retido para inspeção ou retrabalho.
+ATR-00173,OP-00483,Falta de material,634.0,2026-04-20,Componente não disponível no momento da programação.
+ATR-00174,OP-00479,Falta de material,748.3,2026-04-09,Componente não disponível no momento da programação.
+ATR-00175,OP-00459,Falta de material,559.3,2026-04-13,Componente não disponível no momento da programação.
+ATR-00176,OP-00319,Falta de material,429.3,2026-04-21,Componente não disponível no momento da programação.
+ATR-00177,OP-00565,Falta de material,17.4,2026-04-11,Componente não disponível no momento da programação.
+ATR-00178,OP-00296,Falta de material,562.7,2026-04-10,Componente não disponível no momento da programação.
+ATR-00179,OP-00296,Quebra de máquina,40.2,2026-04-11,Equipamento aguardando manutenção corretiva.
+ATR-00180,OP-00141,Falta de material,291.4,2026-04-21,Componente não disponível no momento da programação.
+ATR-00181,OP-00141,Falta de material,176.1,2026-04-22,Componente não disponível no momento da programação.
+ATR-00182,OP-00362,Quebra de máquina,7.3,2026-04-23,Equipamento aguardando manutenção corretiva.
+ATR-00183,OP-00048,Quebra de máquina,24.9,2026-04-18,Equipamento aguardando manutenção corretiva.
+ATR-00184,OP-00328,Quebra de máquina,472.7,2026-04-18,Equipamento aguardando manutenção corretiva.
+ATR-00185,OP-00358,Reprogramação da produção,12.2,2026-04-23,Prioridade alterada devido à demanda urgente.
+ATR-00186,OP-00579,Falta de material,26.8,2026-04-17,Componente não disponível no momento da programação.
+ATR-00187,OP-00468,Quebra de máquina,445.7,2026-04-29,Equipamento aguardando manutenção corretiva.
+ATR-00188,OP-00364,Falta de material,24.8,2026-04-19,Componente não disponível no momento da programação.
+ATR-00189,OP-00390,Quebra de máquina,688.2,2026-04-16,Equipamento aguardando manutenção corretiva.
+ATR-00190,OP-00077,Problema de qualidade,416.7,2026-04-25,Lote retido para inspeção ou retrabalho.
+ATR-00191,OP-00095,Reprogramação da produção,27.1,2026-04-26,Prioridade alterada devido à demanda urgente.
+ATR-00192,OP-00256,Quebra de máquina,412.8,2026-04-23,Equipamento aguardando manutenção corretiva.
+ATR-00193,OP-00523,Reprogramação da produção,318.1,2026-04-20,Prioridade alterada devido à demanda urgente.
+ATR-00194,OP-00523,Ferramental indisponível,171.2,2026-04-21,Ferramenta em manutenção ou compartilhada.
+ATR-00195,OP-00567,Falta de material,550.6,2026-04-14,Componente não disponível no momento da programação.
+ATR-00196,OP-00091,Quebra de máquina,343.0,2026-04-26,Equipamento aguardando manutenção corretiva.
+ATR-00197,OP-00091,Problema de qualidade,145.2,2026-04-27,Lote retido para inspeção ou retrabalho.
+ATR-00198,OP-00345,Problema de qualidade,17.1,2026-05-01,Lote retido para inspeção ou retrabalho.
+ATR-00199,OP-00065,Quebra de máquina,505.5,2026-04-29,Equipamento aguardando manutenção corretiva.
+ATR-00200,OP-00324,Falta de mão de obra,8.0,2026-05-06,Capacidade reduzida no turno planejado.
+ATR-00201,OP-00056,Quebra de máquina,441.3,2026-05-06,Equipamento aguardando manutenção corretiva.
+ATR-00202,OP-00530,Problema de qualidade,13.1,2026-05-02,Lote retido para inspeção ou retrabalho.
+ATR-00203,OP-00530,Falta de material,18.4,2026-05-03,Componente não disponível no momento da programação.
+ATR-00204,OP-00349,Falta de material,316.1,2026-05-13,Componente não disponível no momento da programação.
+ATR-00205,OP-00152,Quebra de máquina,473.5,2026-05-09,Equipamento aguardando manutenção corretiva.
+ATR-00206,OP-00452,Quebra de máquina,42.9,2026-05-09,Equipamento aguardando manutenção corretiva.
+ATR-00207,OP-00282,Quebra de máquina,367.2,2026-05-05,Equipamento aguardando manutenção corretiva.
+ATR-00208,OP-00265,Reprogramação da produção,281.2,2026-05-12,Prioridade alterada devido à demanda urgente.
+ATR-00209,OP-00169,Reprogramação da produção,406.1,2026-05-02,Prioridade alterada devido à demanda urgente.
+ATR-00210,OP-00026,Falta de mão de obra,441.6,2026-05-02,Capacidade reduzida no turno planejado.
+ATR-00211,OP-00470,Falta de material,1.6,2026-05-03,Componente não disponível no momento da programação.
+ATR-00212,OP-00470,Falta de material,7.6,2026-05-03,Componente não disponível no momento da programação.
+ATR-00213,OP-00348,Ferramental indisponível,40.2,2026-05-04,Ferramenta em manutenção ou compartilhada.
+ATR-00214,OP-00104,Problema de qualidade,287.4,2026-05-10,Lote retido para inspeção ou retrabalho.
+ATR-00215,OP-00168,Falta de material,338.9,2026-05-19,Componente não disponível no momento da programação.
+ATR-00216,OP-00609,Falta de material,352.6,2026-05-11,Componente não disponível no momento da programação.
+ATR-00217,OP-00239,Falta de material,428.4,2026-05-12,Componente não disponível no momento da programação.
+ATR-00218,OP-00311,Problema de qualidade,438.4,2026-05-11,Lote retido para inspeção ou retrabalho.
+ATR-00219,OP-00012,Falta de material,309.1,2026-05-14,Componente não disponível no momento da programação.
+ATR-00220,OP-00611,Quebra de máquina,295.5,2026-05-15,Equipamento aguardando manutenção corretiva.
+ATR-00221,OP-00571,Ferramental indisponível,39.5,2026-05-14,Ferramenta em manutenção ou compartilhada.
+ATR-00222,OP-00376,Reprogramação da produção,185.2,2026-05-15,Prioridade alterada devido à demanda urgente.
+ATR-00223,OP-00376,Quebra de máquina,238.6,2026-05-16,Equipamento aguardando manutenção corretiva.
+ATR-00224,OP-00396,Falta de material,322.6,2026-05-21,Componente não disponível no momento da programação.
+ATR-00225,OP-00153,Falta de material,159.8,2026-05-22,Componente não disponível no momento da programação.
+ATR-00226,OP-00153,Falta de mão de obra,67.7,2026-05-23,Capacidade reduzida no turno planejado.
+ATR-00227,OP-00406,Falta de material,442.9,2026-05-13,Componente não disponível no momento da programação.
+ATR-00228,OP-00355,Falta de material,277.4,2026-05-21,Componente não disponível no momento da programação.
+ATR-00229,OP-00273,Outros,156.2,2026-05-27,Ocorrência operacional não classificada.
+ATR-00230,OP-00273,Falta de material,68.5,2026-05-28,Componente não disponível no momento da programação.
+ATR-00231,OP-00451,Falta de mão de obra,69.6,2026-05-29,Capacidade reduzida no turno planejado.
+ATR-00232,OP-00195,Reprogramação da produção,46.2,2026-05-24,Prioridade alterada devido à demanda urgente.
+ATR-00233,OP-00412,Falta de material,277.9,2026-05-17,Componente não disponível no momento da programação.
+ATR-00234,OP-00585,Reprogramação da produção,238.9,2026-06-05,Prioridade alterada devido à demanda urgente.
+ATR-00235,OP-00233,Falta de material,165.1,2026-06-06,Componente não disponível no momento da programação.
+ATR-00236,OP-00236,Outros,204.7,2026-06-03,Ocorrência operacional não classificada.
+ATR-00237,OP-00052,Quebra de máquina,149.0,2026-06-11,Equipamento aguardando manutenção corretiva.
+ATR-00238,OP-00382,Quebra de máquina,192.1,2026-05-31,Equipamento aguardando manutenção corretiva.
+ATR-00239,OP-00190,Problema de qualidade,166.2,2026-06-13,Lote retido para inspeção ou retrabalho.
+ATR-00240,OP-00119,Quebra de máquina,249.7,2026-06-04,Equipamento aguardando manutenção corretiva.
+ATR-00241,OP-00347,Outros,13.7,2026-06-14,Ocorrência operacional não classificada.
+ATR-00242,OP-00145,Falta de mão de obra,198.2,2026-06-07,Capacidade reduzida no turno planejado.
+ATR-00243,OP-00425,Reprogramação da produção,141.2,2026-06-12,Prioridade alterada devido à demanda urgente.
+ATR-00244,OP-00425,Falta de mão de obra,6.1,2026-06-13,Capacidade reduzida no turno planejado.
+ATR-00245,OP-00559,Quebra de máquina,135.5,2026-06-09,Equipamento aguardando manutenção corretiva.
+ATR-00246,OP-00161,Ferramental indisponível,7.1,2026-06-19,Ferramenta em manutenção ou compartilhada.
+ATR-00247,OP-00161,Falta de material,17.6,2026-06-20,Componente não disponível no momento da programação.
+ATR-00248,OP-00465,Quebra de máquina,95.3,2026-06-16,Equipamento aguardando manutenção corretiva.
+ATR-00249,OP-00465,Reprogramação da produção,23.3,2026-06-17,Prioridade alterada devido à demanda urgente.
+ATR-00250,OP-00326,Reprogramação da produção,151.8,2026-06-10,Prioridade alterada devido à demanda urgente.
+ATR-00251,OP-00154,Ferramental indisponível,72.6,2026-06-21,Ferramenta em manutenção ou compartilhada.
+ATR-00252,OP-00575,Quebra de máquina,21.6,2026-06-22,Equipamento aguardando manutenção corretiva.
+ATR-00253,OP-00575,Falta de mão de obra,38.7,2026-06-23,Capacidade reduzida no turno planejado.
+ATR-00254,OP-00088,Falta de material,108.7,2026-06-12,Componente não disponível no momento da programação.
+ATR-00255,OP-00462,Ferramental indisponível,65.4,2026-06-17,Ferramenta em manutenção ou compartilhada.
+ATR-00256,OP-00462,Quebra de máquina,46.4,2026-06-18,Equipamento aguardando manutenção corretiva.
+ATR-00257,OP-00222,Falta de material,56.7,2026-06-17,Componente não disponível no momento da programação.
+ATR-00258,OP-00222,Reprogramação da produção,70.5,2026-06-18,Prioridade alterada devido à demanda urgente.
+ATR-00259,OP-00517,Falta de material,88.7,2026-06-19,Componente não disponível no momento da programação.
+ATR-00260,OP-00044,Quebra de máquina,54.4,2026-06-23,Equipamento aguardando manutenção corretiva.
+ATR-00261,OP-00562,Falta de material,66.3,2026-06-24,Componente não disponível no momento da programação.
+ATR-00262,OP-00422,Quebra de máquina,48.6,2026-06-25,Equipamento aguardando manutenção corretiva.
+ATR-00263,OP-00127,Problema de qualidade,54.0,2026-06-22,Lote retido para inspeção ou retrabalho.
+ATR-00264,OP-00593,Falta de material,53.1,2026-06-25,Componente não disponível no momento da programação.
+ATR-00265,OP-00009,Quebra de máquina,50.1,2026-06-23,Equipamento aguardando manutenção corretiva.
+ATR-00266,OP-00019,Falta de material,24.4,2026-06-28,Componente não disponível no momento da programação.
+ATR-00267,OP-00263,Falta de material,57.2,2026-06-21,Componente não disponível no momento da programação.
+ATR-00268,OP-00448,Reprogramação da produção,27.2,2026-06-28,Prioridade alterada devido à demanda urgente.
+ATR-00269,OP-00214,Falta de mão de obra,41.9,2026-06-24,Capacidade reduzida no turno planejado.
+ATR-00270,OP-00193,Reprogramação da produção,9.3,2026-06-27,Prioridade alterada devido à demanda urgente.
+ATR-00271,OP-00193,Falta de material,19.8,2026-06-28,Componente não disponível no momento da programação.
+ATR-00272,OP-00213,Falta de material,43.3,2026-06-24,Componente não disponível no momento da programação.
+ATR-00273,OP-00375,Falta de material,11.4,2026-06-29,Componente não disponível no momento da programação.
+ATR-00274,OP-00481,Ferramental indisponível,14.6,2026-06-29,Ferramenta em manutenção ou compartilhada.
